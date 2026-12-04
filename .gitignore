@@ -1,0 +1,4 @@
+build*
+!/build-firmware.sh
+!.vscode/*
+/.localsetting
